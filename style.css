@@ -1,0 +1,18 @@
+/* Happy Plates menu website */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #2b2118; background: #fbf6ee; }
+.top { text-align: center; padding: 40px 20px 28px; background: #f26b3a; color: #fff; }
+.logo { margin: 0; font-weight: 800; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; opacity: .9; }
+.logo::before { content: "◍ "; }
+h1 { margin: 8px 0 6px; font-size: clamp(30px, 6vw, 46px); line-height: 1.1; }
+.sub { margin: 0 auto; max-width: 520px; font-size: 16px; opacity: .92; }
+.new { display: inline-block; margin: 16px 0 0; padding: 6px 14px; border-radius: 99px; background: #fff3d6; color: #8a3b14; font-weight: 700; font-size: 15px; }
+main { max-width: 1080px; margin: 0 auto; padding: 8px 20px 40px; }
+h2 { margin: 32px 0 14px; font-size: 24px; color: #b8461d; }
+.menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+.dish { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(60, 35, 10, .12); }
+.dish img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eadfce; }
+.dish h3 { margin: 12px 14px 4px; font-size: 18px; }
+.desc { margin: 0 14px; font-size: 14px; line-height: 1.45; color: #5d4e40; }
+.price { margin: 10px 14px 14px; font-weight: 800; font-size: 17px; color: #1f7a4a; }
+footer { text-align: center; padding: 18px 20px 30px; font-size: 13px; color: #8a7a6a; }
