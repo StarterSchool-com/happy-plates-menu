@@ -48,3 +48,7 @@ Change the line at the top of the page to: **New this week: Crispy Tofu Ramen an
 **It's not a problem (no comment needed) if:**
 - you would have worded a description differently, but it's true
 - the spaces or indents in the code look different
+
+## Before anyone merges Leo's pull request
+
+Leo's pull request has **6 problems** in all. Fix all 6 on his branch before you merge, not only the ones you commented on. If a fix needs lines that Leo removed, copy them from `index.html` on main and put them back in the same place they were on main. Then read his final version once more against every section and every rule above, top to bottom. The 3 checks can't do this for you: they only test the format.

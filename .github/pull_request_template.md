@@ -7,5 +7,5 @@
 
 
 ## How I checked
-<!-- Example: All 3 checks are green, and I read my dish block line by line. -->
+<!-- Example: I read my dish block line by line. After I open this pull request, I will wait for the 3 checks and fix any red one. -->
 
